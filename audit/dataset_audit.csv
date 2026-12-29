@@ -1,0 +1,52 @@
+dataset,bibkey,provenance,families,level,supervision,finest_interval,span,subjects,finest_interval_s,span_s,subjects_n
+CODE-15%,ribeiro2020automaticCODE,clinical,P,L1,CO,2.5 ms,one exam,233.8k,0.0025,10,233770
+SaMi-Trop,ribeiro2021sami,clinical,P,L1,CO,2.5 ms,one exam,1959,0.0025,10,1959
+IKEM,sejak2023electrocardioguardIKEM,clinical,P,L1,NO,2 ms,exams,30.3k,0.002,10,30290
+PhysioNet,moody2011physionet,clinical,P,L1,CO;NA,2.5 ms,one record,45k,0.0025,1800,45000
+NSRR,zhang2018nationalNSRR,clinical,P,L1,CO;NA,2.5 ms,one night,26.8k,0.0025,28800,26808
+VV,toye2025vitalvideos,clinical,P,L1,CO,16.7 ms,2x30 s,850,0.0167,60,850
+PPG-BP,liang2018newPPGBP,clinical,P,L1,CO,1 ms,3x2.1 s,219,0.001,6.3,219
+PulseDB,wang2023pulsedb,clinical,P,L1,CO,8 ms,hours,5361,0.008,9800,5361
+MESA,chen2015racialMESA,clinical,P,L1,CO,2 ms,one night,2230,0.002,28800,2230
+HiRID,hyland2020earlyHiRiD,clinical,P,L2,CO,2 min,ICU stay,33.9k,120,172800,33905
+VTaC,lehman2023vtac,clinical,P,L1,EV,2 ms,alarm window,~2k,0.002,360,2000
+TUH-EEG,khalkhali2021lowTUH-EEG,clinical,P,L1,EV;NA,4 ms,session,16k,0.004,1800,16000
+EHRSHOT,wornow2023ehrshot,clinical,P;V,L2,CO,event,EHR history,6.7k,,,6739
+NHANES,national2022nationalNHANES,clinical,P;C,L2,CO;SR,visit,one visit,~5k,,,5000
+eICU,pollard2018eicu,clinical,P;C,L2,CO;NA,1 min,ICU stay,139.4k,60,172800,139367
+AmsterdamUMCdb,thoral2021sharingAmsterdam,clinical,P;C,L2,CO,1 min,ICU stay,20.1k,60,172800,20109
+MIMIC-IV,johnson2024mimicIV,clinical,P;C;V,L1-L2,CO;NA,2 ms,hospital stay,364.6k,0.002,345600,364627
+VitalDB,lee2022vitaldb,clinical,P;C,L1,CO;NA,2 ms,one surgery,6388,0.002,10800,6388
+MC-MED,kansal2025multimodalMC-Med,clinical,P;C,L1-L2,CO;NA,2 ms,ED visit,70.5k,0.002,21600,70545
+UCSF-PPG,avram2020digitalUCSF-PPG,wearable,P,L1,CO,10 ms,short recordings,54k,0.01,20,54000
+emg2qwerty,sivakumar2024emg2qwerty,wearable,P,L1,EV,0.5 ms,~3 h,108,0.0005,10800,108
+FEEL,singh2026feel,wearable,P,L1-L2,SR,varies,per source,pooled,,,
+CAPTURE-24,chan2021capture24,wearable,M,L1,EV,10 ms,~24 h,151,0.01,86400,151
+HUNT4,aasvold2023cohortHUNT4,wearable,M,L1,NO,20 ms,~1 wk,35k,0.02,604800,35000
+COVID-19 Sounds,xia2021covid,wearable,C,L1,CO;SR,62.5 us,short samples,36k,0.0000625,40,36000
+HHAR,heterogeneity_activity_recognition_344HHAR,wearable,M,L1,EV,5 ms,lab session,9,0.005,3600,9
+WISDM,weiss2019wisdm,wearable,M,L1,EV,50 ms,lab session,51,0.05,3240,51
+UCI-HAR,anguita2013publicUCI-HAR,wearable,M,L1,EV,20 ms,lab session,30,0.02,900,30
+GeoComp,datasetgeolocation,wearable,L,L2,EV,event,-,740k,,,740000
+emg2pose,salter2024emg2pose,wearable,P;M,L1,EV,0.5 ms,~2 h,193,0.0005,7200,193
+DWB,mcduff2024googleDWB,wearable,P;M;C;L,L2-L3,SR,1 min,4 wk,4182,60,2419200,4182
+MMASH,rossi2020multilevelMMASH,wearable,P;M;C,L1-L2,SR;CO,beat-to-beat,24 h,22,1,86400,22
+PH-LLM,khasentino2025personalPHLLM,wearable,P;M;C,L3,LA,1 day,>=15 d,4163,86400,1296000,4163
+Anxiety,elgendi2022datasetAnxiety,wearable,P;C,L1,SR,2 ms,lab session,19,0.002,1800,19
+Ego4D,grauman2022ego4d,wearable,M;C;V,L1,EV;NA,1 ms,~4 h,923,0.001,14400,923
+EmoWear,rahmani2024emowear,wearable,P;M,L1,SR,4 ms,~1.4 h,49,0.004,5040,49
+ExtraSensory,vaizman2017recognizingExtrasensory,wearable,M;C;L,L1-L2,SR,25 ms,days,60,0.025,604800,60
+K-EmoPhone,kang2023kemophone,wearable,P;M;C;L,L1-L3,SR,25 ms,7 d,77,0.025,604800,77
+AI4FoodDB,romero2023ai4fooddb,wearable,P;M;C;L,L1-L3,SR;CO,4 ms,1 mo,100,0.004,2592000,100
+SensorLM,zhang2026sensorlm,wearable,P;M;C;L,L2,LA,1 min,weeks,103k,60,1814400,103000
+PHIA,merrill2026transformingPHIA,wearable,P;M;C;L,L2-L3,LA,1 min,days,465,60,864000,465
+PMData,thambawita2020pmdata,wearable,P;C;L,L2-L3,SR,1 min,5 mo,16,60,12960000,16
+LifeSnaps,yfantidou2022lifesnaps,wearable,P;C;L,L2-L3,SR,1 min,~4 mo,71,60,10368000,71
+GLOBEM,xu2022globem,wearable,C;L,L2,SR,1 day,4 yearly waves,497,86400,6048000,497
+AW_FB,fuller2020usingAW-FB,wearable,P;C;L,L3,EV,1 min,~2 h,49,60,7200,49
+TILES-18,mundnich2020tiles2018,wearable,P;M;C,L1-L3,SR,1 min,10 wk,212,60,6048000,212
+TILES-19,yau2022tiles2019,wearable,P;C,L2-L3,SR,1 min,3 wk,57,60,1814400,57
+Opportunity++,ciliberto2021opportunity++,wearable,M;C;V,L1,EV,25 ms,~5 h,4,0.025,18000,4
+WECMD,guo2026wecmd,wearable,M;C;L;V,L1,NO,10 ms,180 min sequences,10,0.01,10800,10
+TEPT,bosch2025travelTEPT,wearable,P;M;C;L,L1-L2,SR,1 s,1 yr,44,1,31536000,44
+UK Biobank,bycroft2018uk,hybrid,P;M;C,L1-L2,CO;SR,10 ms,~7 d,502k,0.01,604800,502000
