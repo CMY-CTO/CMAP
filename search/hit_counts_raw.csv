@@ -1,0 +1,414 @@
+Words,"G1 (sensing) = ""sensor"" OR ""wearable"" OR ""mobile sensing"" OR ""IMU"" OR ""physiological signal"" OR ""context-aware"";",,,,,,,,,,,,,,
+,"G2 (personalization) = ""personalization"" OR ""personalized"" OR ""user model"" OR ""adaptation"" OR ""profiling"" OR ""recommendation"";",,,,,,,,,,,,,,
+,"G3 (concern) = ""privacy"" OR ""security"" OR ""fusion"" OR ""inference"" OR ""protection"".",,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+Operation,G1∧G2 as the core query,,,,,,,,,,,,,,
+,G1∧G2∧G3 as the focused query,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+Publisher Library,ACM Digital Library,,,,,,,,,,,,,,
+,IEEE Xplore,,,,,,,,,,,,,,
+,ScienceDirect,,,,,,,,,,,,,,
+,Springer Nature Link,,,,,,,,,,,,,,
+,Google Scholar for coverage of NeurIPS/UbiComp/CHI/IMWUT-style venues.,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+Duration,2015-2026,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+Words/Publisher,ACM Digital Library,IEEE Xplore,ScienceDirect,SpringerNatureLink,Google Scholar,,,G1∧G2∧G3,ACM Digital Library,IEEE Xplore,ScienceDirect,SpringerLink,Google Scholar,,
+sensor,"62,535","353,043","1,000,000+","803,635","1,000,000+",,"""sensor""""personalization""""privacy""","sensor&
+personalization&privacy","2,536",88,"17,908","49,005","20,600",,"""sensor""AND""personalization""AND""privacy"""
+wearable,"25,487","50,397","441,630","108,387","920,000",,"""sensor""""personalization""""security""","sensor&
+personalization&security","1,990",55,"18,625","85,693","19,600",,"""sensor""AND""personalization""AND""security"""
+mobile sensing,"1,479",761,"2,112","1,889","18,800",,"""sensor""""personalization""""fusion""","sensor&
+personalization&fusion","1,532",49,"15,196","33,377","18,100",,"""sensor""AND""personalization""AND""fusion"""
+IMU,"5,746","9,483","19,520","20,063","165,000",,"""sensor""""personalization""""inference""","sensor&
+personalization&inference","1,847",32,"10,755","45,559","17,700",,"""sensor""AND""personalization""AND""inference"""
+physiological signal,"1,221","1,086","22,593","18,546","21,400",,"""sensor""""personalization""""protection""","sensor&
+personalization&protection","1,598",24,"20,686","87,200","18,100",,"""sensor""AND""personalization""AND""protection"""
+context-aware,"15,705","12,064","31,292","40,421","364,000",,"""sensor""""personalized""""privacy""","sensor&
+personalized&privacy","4,763",414,"17,910","49,005","86,600",,"""sensor""AND""personalized""AND""privacy"""
+personalization,"21,333","7,065","365,607","1,000,000+","382,000",,"""sensor""""personalized""""security""","sensor&
+personalized&security","3,723",335,"18,626","85,693","69,400",,"""sensor""AND""personalized""AND""security"""
+personalized,"49,611","33,369","365,607","1,000,000+","1,000,000+",,"""sensor""""personalized""""fusion""","sensor&
+personalized&fusion","2,842",283,"15,196","33,377","44,700",,"""sensor""AND""personalized""AND""fusion"""
+user model,"2,481",299,"4,239","7,677","18,800",,"""sensor""""personalized""""inference""","sensor&
+personalized&inference","3,250",160,"10,755","45,559","27,400",,"""sensor""AND""personalized""AND""inference"""
+adaptation,"58,347","139,973","845,284","1,000,000+","1,000,000+",,"""sensor""""personalized""""protection""","sensor&
+personalized&protection","2,818",135,"20,686","87,200","49,800",,"""sensor""AND""personalized""AND""protection"""
+profiling,"19,452","9,362","1,000,000+","1,000,000+","1,000,000+",,"""sensor""""user model""""privacy""","sensor&
+user model&privacy",411,4,520,704,"3,630",,"""sensor""AND""user model""AND""privacy"""
+recommendation,"47,964","27,711","1,000,000+","1,000,000+","1,000,000+",,"""sensor""""user model""""security""","sensor&
+user model&security",381,1,583,793,"3,450",,"""sensor""AND""user model""AND""security"""
+privacy,"86,967","104,093","250,575","315,378","1,000,000+",,"""sensor""""user model""""fusion""","sensor&
+user model&fusion",289,2,302,364,"2,090",,"""sensor""AND""user model""AND""fusion"""
+security,"105,462","313,294","707,201","1,000,000+","1,000,000+",,"""sensor""""user model""""inference""","sensor&
+user model&inference",363,0,382,819,"2,380",,"""sensor""AND""user model""AND""inference"""
+fusion,"45,629","135,883","691,350","540,435","1,000,000+",,"""sensor""""user model""""protection""","sensor&
+user model&protection",290,1,369,587,"1,870",,"""sensor""AND""user model""AND""protection"""
+inference,"79,274","118,834","549,191","1,000,000+","1,000,000+",,"""sensor""""adaptation""""privacy""","sensor&
+adaptation&privacy","4,619",390,"18,078","49,738","135,000",,"""sensor""AND""adaptation""AND""privacy"""
+protection,"47,916","109,868","1,000,000+","1,000,000+","1,000,000+",,"""sensor""""adaptation""""security""","sensor&
+adaptation&security","4,639",853,"32,764","118,222","116,000",,"""sensor""AND""adaptation""AND""security"""
+,,,,,,,"""sensor""""adaptation""""fusion""","sensor&
+adaptation&fusion","3,865","1,539","37,261","73,987","214,000",,"""sensor""AND""adaptation""AND""fusion"""
+,,,,,,,"""sensor""""adaptation""""inference""","sensor&
+adaptation&inference","4,613",877,"31,384","89,732","60,600",,"""sensor""AND""adaptation""AND""inference"""
+,,,,,,,"""sensor""""adaptation""""protection""","sensor&
+adaptation&protection","3,116",212,"42,137","142,428","143,000",,"""sensor""AND""adaptation""AND""protection"""
+G1∧G2,ACM Digital Library,IEEE Xplore,ScienceDirect,SpringerLink,Google Scholar,,"""sensor""""profiling""""privacy""","sensor&
+profiling&privacy","2,027",45,"22,063","21,755","44,900",,"""sensor""AND""profiling""AND""privacy"""
+"sensor&
+personalization","4,046",410,"60,764","202,492","33,800",personalization,"""sensor""""profiling""""security""","sensor&
+profiling&security","2,007",87,"47,415","53,649","26,000",,"""sensor""AND""profiling""AND""security"""
+"sensor&
+personalized","8,923","2,810","60,764","202,492","353,000",personalized,"""sensor""""profiling""""fusion""","sensor&
+profiling&fusion","1,381",60,"59,768","35,175","36,800",,"""sensor""AND""profiling""AND""fusion"""
+"sensor&
+user model",629,19,"1,146","1,720","6,990",user model,"""sensor""""profiling""""inference""","sensor&
+profiling&inference","1,918",51,"37,715","48,899","21,000",,"""sensor""AND""profiling""AND""inference"""
+"sensor&
+adaptation","11,415","10,736","147,974","379,275","1,000,000+",adaptation,"""sensor""""profiling""""protection""","sensor&
+profiling&protection","1,528",26,"94,843","89,665","56,700",,"""sensor""AND""profiling""AND""protection"""
+"sensor&
+profiling","3,424",792,"427,054","231,708","273,000",profiling,"""sensor""""recommendation""""privacy""","sensor&
+recommendation&privacy","2,947",60,"19,838","32,343","76,400",,"""sensor""AND""recommendation""AND""privacy"""
+"sensor&
+recommendation","5,227",938,"116,232","196,418","177,000",recommendation,"""sensor""""recommendation""""security""","sensor&
+recommendation&security","2,784",148,"31,003","69,356","53,300",,"""sensor""AND""recommendation""AND""security"""
+"wearable&
+personalization","3,355",395,"41,802","65,773","30,900",,"""sensor""""recommendation""""fusion""","sensor&
+recommendation&fusion","1,997",98,"18,551","29,080","30,400",,"""sensor""AND""recommendation""AND""fusion"""
+"wearable&
+personalized","7,044","2,907","41,802","65,773","201,000",,"""sensor""""recommendation""""inference""","sensor&
+recommendation&inference","2,396",53,"17,872","42,733","23,400",,"""sensor""AND""recommendation""AND""inference"""
+"wearable&
+user model",457,6,486,638,"3,710",,"""sensor""""recommendation""""protection""","sensor&
+recommendation&protection","2,123",29,"37,071","83,907","42,100",,"""sensor""AND""recommendation""AND""protection"""
+"wearable&
+adaptation","5,062","1,633","51,668","60,427","117,000",,"""wearable""""personalization""""privacy""","wearable&
+personalization&privacy","2,153",115,"13,925","24,054","19,900",,"""wearable""AND""personalization""AND""privacy"""
+"wearable&
+profiling","1,568",125,"164,354","32,560","25,400",,"""wearable""""personalization""""security""","wearable&
+personalization&security","1,527",47,"12,853","30,258","19,500",,"""wearable""AND""personalization""AND""security"""
+"wearable&
+recommendation","2,875",272,"69,212","37,795","44,100",,"""wearable""""personalization""""fusion""","wearable&
+personalization&fusion","1,196",43,"8,980","10,961","16,800",,"""wearable""AND""personalization""AND""fusion"""
+"mobile sensing&
+personalization",246,5,506,"1,158","2,520",,"""wearable""""personalization""""inference""","wearable&
+personalization&inference","1,430",51,"6,989","15,642","15,600",,"""wearable""AND""personalization""AND""inference"""
+"mobile sensing&
+personalized",480,28,506,"1,158","7,200",,"""wearable""""personalization""""protection""","wearable&
+personalization&protection","1,292",23,"14,112","28,641","18,400",,"""wearable""AND""personalization""AND""protection"""
+"mobile sensing&
+user model",57,0,15,39,274,,"""wearable""""personalized""""privacy""","wearable&
+personalized&privacy","3,881",648,"13,925","24,054","71,600",,"""wearable""AND""personalized""AND""privacy"""
+"mobile sensing&
+adaptation",363,43,505,"1,199","7,930",,"""wearable""""personalized""""security""","wearable&
+personalized&security","2,687",480,"12,853","30,258","42,000",,"""wearable""AND""personalized""AND""security"""
+"mobile sensing&
+profiling",150,5,786,566,"2,620",,"""wearable""""personalized""""fusion""","wearable&
+personalized&fusion","2,057",231,"8,980","10,961","23,000",,"""wearable""AND""personalized""AND""fusion"""
+"mobile sensing&
+recommendation",230,10,523,691,"4,000",,"""wearable""""personalized""""inference""","wearable&
+personalized&inference","2,361",196,"6,989","15,642","22,000",,"""wearable""AND""personalized""AND""inference"""
+"IMU&
+personalization",809,26,"2,025","7,892","7,020",,"""wearable""""personalized""""protection""","wearable&
+personalized&protection","2,132",159,"14,112","28,641","32,800",,"""wearable""AND""personalized""AND""protection"""
+"IMU&
+personalized","1,526",134,"2,025","7,892","18,900",,"""wearable""""user model""""privacy""","wearable&
+user model&privacy",335,3,263,330,"2,320",,"""wearable""AND""user model""AND""privacy"""
+"IMU&
+user model",166,0,33,60,512,,"""wearable""""user model""""security""","wearable&
+user model&security",282,2,260,310,"1,790",,"""wearable""AND""user model""AND""security"""
+"IMU&
+adaptation","1,583",387,"4,341","12,131","25,200",,"""wearable""""user model""""fusion""","wearable&
+user model&fusion",228,0,157,158,"1,140",,"""wearable""AND""user model""AND""fusion"""
+"IMU&
+profiling",575,12,"5,537","4,750","12,700",,"""wearable""""user model""""inference""","wearable&
+user model&inference",269,0,177,334,"1,330",,"""wearable""AND""user model""AND""inference"""
+"IMU&
+recommendation",698,9,"2,435","4,840","15,500",,"""wearable""""user model""""protection""","wearable&
+user model&protection",233,2,189,256,"1,030",,"""wearable""AND""user model""AND""protection"""
+"physiological signal&
+personalization",332,6,"6,275","10,500","3,170",,"""wearable""""adaptation""""privacy""","wearable&
+adaptation&privacy","2,744",189,"9,149","19,564","40,000",,"""wearable""AND""adaptation""AND""privacy"""
+"physiological signal&
+personalized",580,53,"6,275","10,500","12,200",,"""wearable""""adaptation""""security""","wearable&
+adaptation&security","2,135",134,"11,789","26,782","30,900",,"""wearable""AND""adaptation""AND""security"""
+"physiological signal&
+user model",73,0,115,155,212,,"""wearable""""adaptation""""fusion""","wearable&
+adaptation&fusion","1,924",180,"10,972","11,554","23,100",,"""wearable""AND""adaptation""AND""fusion"""
+"physiological signal&
+adaptation",507,55,"6,023","12,085","13,000",,"""wearable""""adaptation""""inference""","wearable&
+adaptation&inference","2,244",167,"10,102","15,670","22,600",,"""wearable""AND""adaptation""AND""inference"""
+"physiological signal&
+profiling",219,2,"8,227","5,645","2,800",,"""wearable""""adaptation""""protection""","wearable&
+adaptation&protection","1,717",57,"16,179","26,498","26,800",,"""wearable""AND""adaptation""AND""protection"""
+"physiological signal&
+recommendation",298,3,"3,485","5,709","3,400",,"""wearable""""profiling""""privacy""","wearable&
+profiling&privacy","1,178",27,"12,035","9,821","19,200",,"""wearable""AND""profiling""AND""privacy"""
+"context- aware&
+personalization","3,373",360,"9,136","22,960","19,900",personalization,"""wearable""""profiling""""security""","wearable&
+profiling&security","1,057",21,"18,782","13,505","18,400",,"""wearable""AND""profiling""AND""security"""
+"context- aware&
+personalized","5,857","1,092","9,136","22,960","41,600",personalized,"""wearable""""profiling""""fusion""","wearable&
+profiling&fusion",845,15,"22,461","5,383","14,500",,"""wearable""AND""profiling""AND""fusion"""
+"context- aware&
+user model",450,5,612,"1,081","6,740",user model,"""wearable""""profiling""""inference""","wearable&
+profiling&inference","1,016",22,"13,657","8,311","13,600",,"""wearable""AND""profiling""AND""inference"""
+"context- aware&
+adaptation","5,494","1,641","13,609","32,671","47,400",adaptation,"""wearable""""profiling""""protection""","wearable&
+profiling&protection",920,9,"46,092","15,349","18,200",,"""wearable""AND""profiling""AND""protection"""
+"context- aware&
+profiling","1,636",132,"11,833","12,948","19,600",profiling,"""wearable""""recommendation""""privacy""","wearable&
+recommendation&privacy","1,911",39,"13,406","14,657","28,500",,"""wearable""AND""recommendation""AND""privacy"""
+"context- aware&
+recommendation","4,639",936,"10,744","18,041","40,100",recommendation,"""wearable""""recommendation""""security""","wearable&
+recommendation&security","1,555",33,"16,299","18,332","22,400",,"""wearable""AND""recommendation""AND""security"""
+,,,,,,,"""wearable""""recommendation""""fusion""","wearable&
+recommendation&fusion","1,224",24,"8,515","6,096","17,800",,"""wearable""AND""recommendation""AND""fusion"""
+,,,,,,,"""wearable""""recommendation""""inference""","wearable&
+recommendation&inference","1,360",19,"8,727","9,690","17,600",,"""wearable""AND""recommendation""AND""inference"""
+,,,,,,,"""wearable""""recommendation""""protection""","wearable&
+recommendation&protection","1,337",15,"23,675","18,221","18,600",,"""wearable""AND""recommendation""AND""protection"""
+,,,,,,,"""mobile sensing""""personalization""""privacy""","mobile sensing&
+personalization&privacy",194,0,306,587,"1,900",,"""mobile sensing""AND""personalization""AND""privacy"""
+,,,,,,,"""mobile sensing""""personalization""""security""","mobile sensing&
+personalization&security",128,0,226,609,"1,280",,"""mobile sensing""AND""personalization""AND""security"""
+,,,,,,,"""mobile sensing""""personalization""""fusion""","mobile sensing&
+personalization&fusion",113,1,160,276,924,,"""mobile sensing""AND""personalization""AND""fusion"""
+,,,,,,,"""mobile sensing""""personalization""""inference""","mobile sensing&
+personalization&inference",169,1,203,497,"1,250",,"""mobile sensing""AND""personalization""AND""inference"""
+,,,,,,,"""mobile sensing""""personalization""""protection""","mobile sensing&
+personalization&protection",124,0,187,543,889,,"""mobile sensing""AND""personalization""AND""protection"""
+,,,,,,,"""mobile sensing""""personalized""""privacy""","mobile sensing&
+personalized&privacy",339,11,306,587,"5,010",,"""mobile sensing""AND""personalized""AND""privacy"""
+,,,,,,,"""mobile sensing""""personalized""""security""","mobile sensing&
+personalized&security",195,3,226,609,"3,590",,"""mobile sensing""AND""personalized""AND""security"""
+,,,,,,,"""mobile sensing""""personalized""""fusion""","mobile sensing&
+personalized&fusion",166,1,160,276,"2,450",,"""mobile sensing""AND""personalized""AND""fusion"""
+,,,,,,,"""mobile sensing""""personalized""""inference""","mobile sensing&
+personalized&inference",273,3,203,497,"2,760",,"""mobile sensing""AND""personalized""AND""inference"""
+,,,,,,,"""mobile sensing""""personalized""""protection""","mobile sensing&
+personalized&protection",180,3,187,543,"2,510",,"""mobile sensing""AND""personalized""AND""protection"""
+,,,,,,,"""mobile sensing""""user model""""privacy""","mobile sensing&
+user model&privacy",52,0,8,31,200,,"""mobile sensing""AND""user model""AND""privacy"""
+,,,,,,,"""mobile sensing""""user model""""security""","mobile sensing&
+user model&security",44,0,11,21,146,,"""mobile sensing""AND""user model""AND""security"""
+,,,,,,,"""mobile sensing""""user model""""fusion""","mobile sensing&
+user model&fusion",39,0,7,9,100,,"""mobile sensing""AND""user model""AND""fusion"""
+,,,,,,,"""mobile sensing""""user model""""inference""","mobile sensing&
+user model&inference",49,0,8,23,130,,"""mobile sensing""AND""user model""AND""inference"""
+,,,,,,,"""mobile sensing""""user model""""protection""","mobile sensing&
+user model&protection",41,0,8,23,92,,"""mobile sensing""AND""user model""AND""protection"""
+,,,,,,,"""mobile sensing""""adaptation""""privacy""","mobile sensing&
+adaptation&privacy",243,9,215,512,"4,420",over,"""mobile sensing""AND""adaptation""AND""privacy"""
+,,,,,,,"""mobile sensing""""adaptation""""security""","mobile sensing&
+adaptation&security",173,3,221,619,"3,850",,"""mobile sensing""AND""adaptation""AND""security"""
+,,,,,,,"""mobile sensing""""adaptation""""fusion""","mobile sensing&
+adaptation&fusion",166,3,212,352,"3,210",,"""mobile sensing""AND""adaptation""AND""fusion"""
+,,,,,,,"""mobile sensing""""adaptation""""inference""","mobile sensing&
+adaptation&inference",247,6,219,492,"3,220",,"""mobile sensing""AND""adaptation""AND""inference"""
+,,,,,,,"""mobile sensing""""adaptation""""protection""","mobile sensing&
+adaptation&protection",153,0,181,540,"2,510",,"""mobile sensing""AND""adaptation""AND""protection"""
+,,,,,,,"""mobile sensing""""profiling""""privacy""","mobile sensing&
+profiling&privacy",116,1,325,261,"1,710",,"""mobile sensing""AND""profiling""AND""privacy"""
+,,,,,,,"""mobile sensing""""profiling""""security""","mobile sensing&
+profiling&security",102,0,299,287,"1,400",,"""mobile sensing""AND""profiling""AND""security"""
+,,,,,,,"""mobile sensing""""profiling""""fusion""","mobile sensing&
+profiling&fusion",85,0,252,172,"1,040",,"""mobile sensing""AND""profiling""AND""fusion"""
+,,,,,,,"""mobile sensing""""profiling""""inference""","mobile sensing&
+profiling&inference",118,1,303,260,"1,160",,"""mobile sensing""AND""profiling""AND""inference"""
+,,,,,,,"""mobile sensing""""profiling""""protection""","mobile sensing&
+profiling&protection",97,0,260,266,"1,030",,"""mobile sensing""AND""profiling""AND""protection"""
+,,,,,,,"""mobile sensing""""recommendation""""privacy""","mobile sensing&
+recommendation&privacy",172,1,269,350,"2,670",,"""mobile sensing""AND""recommendation""AND""privacy"""
+,,,,,,,"""mobile sensing""""recommendation""""security""","mobile sensing&
+recommendation&security",139,2,242,387,"2,250",,"""mobile sensing""AND""recommendation""AND""security"""
+,,,,,,,"""mobile sensing""""recommendation""""fusion""","mobile sensing&
+recommendation&fusion",117,1,169,177,"1,400",,"""mobile sensing""AND""recommendation""AND""fusion"""
+,,,,,,,"""mobile sensing""""recommendation""""inference""","mobile sensing&
+recommendation&inference",148,0,189,315,"1,610",,"""mobile sensing""AND""recommendation""AND""inference"""
+,,,,,,,"""mobile sensing""""recommendation""""protection""","mobile sensing&
+recommendation&protection",125,1,206,324,"1,470",,"""mobile sensing""AND""recommendation""AND""protection"""
+,,,,,,,"""IMU""""personalization""""privacy""","IMU&
+personalization&privacy",607,3,802,"1,656","4,120",,"""IMU""AND""personalization""AND""privacy"""
+,,,,,,,"""IMU""""personalization""""security""","IMU&
+personalization&security",477,1,655,"2,708","2,830",,"""IMU""AND""personalization""AND""security"""
+,,,,,,,"""IMU""""personalization""""fusion""","IMU&
+personalization&fusion",539,7,977,"2,774","3,630",,"""IMU""AND""personalization""AND""fusion"""
+,,,,,,,"""IMU""""personalization""""inference""","IMU&
+personalization&inference",573,4,672,"2,416","2,730",,"""IMU""AND""personalization""AND""inference"""
+,,,,,,,"""IMU""""personalization""""protection""","IMU&
+personalization&protection",464,0,570,"2,208","2,040",,"""IMU""AND""personalization""AND""protection"""
+,,,,,,,"""IMU""""personalized""""privacy""","IMU&
+personalized&privacy",977,9,802,"1,656","12,800",,"""IMU""AND""personalized""AND""privacy"""
+,,,,,,,"""IMU""""personalized""""security""","IMU&
+personalized&security",716,6,655,"2,708","9,140",,"""IMU""AND""personalized""AND""security"""
+,,,,,,,"""IMU""""personalized""""fusion""","IMU&
+personalized&fusion",882,23,977,"2,774","12,300",,"""IMU""AND""personalized""AND""fusion"""
+,,,,,,,"""IMU""""personalized""""inference""","IMU&
+personalized&inference",887,16,672,"2,416","7,920",,"""IMU""AND""personalized""AND""inference"""
+,,,,,,,"""IMU""""personalized""""protection""","IMU&
+personalized&protection",665,1,570,"2,208","6,520",,"""IMU""AND""personalized""AND""protection"""
+,,,,,,,"""IMU""""user model""""privacy""","IMU&
+user model&privacy",149,0,21,22,246,,"""IMU""AND""user model""AND""privacy"""
+,,,,,,,"""IMU""""user model""""security""","IMU&
+user model&security",133,0,16,30,199,,"""IMU""AND""user model""AND""security"""
+,,,,,,,"""IMU""""user model""""fusion""","IMU&
+user model&fusion",128,0,20,28,273,,"""IMU""AND""user model""AND""fusion"""
+,,,,,,,"""IMU""""user model""""inference""","IMU&
+user model&inference",137,0,16,32,207,,"""IMU""AND""user model""AND""inference"""
+,,,,,,,"""IMU""""user model""""protection""","IMU&
+user model&protection",124,0,12,15,101,,"""IMU""AND""user model""AND""protection"""
+,,,,,,,"""IMU""""adaptation""""privacy""","IMU&
+adaptation&privacy",949,9,827,"1,703","16,000",,"""IMU""AND""adaptation""AND""privacy"""
+,,,,,,,"""IMU""""adaptation""""security""","IMU&
+adaptation&security",788,6,967,"3,459","15,200",,"""IMU""AND""adaptation""AND""security"""
+,,,,,,,"""IMU""""adaptation""""fusion""","IMU&
+adaptation&fusion",980,132,"2,259","5,066","17,700",,"""IMU""AND""adaptation""AND""fusion"""
+,,,,,,,"""IMU""""adaptation""""inference""","IMU&
+adaptation&inference","1,022",32,"1,628","3,862","15,700",,"""IMU""AND""adaptation""AND""inference"""
+,,,,,,,"""IMU""""adaptation""""protection""","IMU&
+adaptation&protection",698,4,836,"2,901","12,400",,"""IMU""AND""adaptation""AND""protection"""
+,,,,,,,"""IMU""""profiling""""privacy""","IMU&
+profiling&privacy",467,0,736,718,"4,330",,"""IMU""AND""profiling""AND""privacy"""
+,,,,,,,"""IMU""""profiling""""security""","IMU&
+profiling&security",423,0,952,"1,474","3,590",,"""IMU""AND""profiling""AND""security"""
+,,,,,,,"""IMU""""profiling""""fusion""","IMU&
+profiling&fusion",430,3,"2,171","1,622","5,580",,"""IMU""AND""profiling""AND""fusion"""
+,,,,,,,"""IMU""""profiling""""inference""","IMU&
+profiling&inference",466,2,"1,326","1,456","3,560",,"""IMU""AND""profiling""AND""inference"""
+,,,,,,,"""IMU""""profiling""""protection""","IMU&
+profiling&protection",393,0,"1,108","1,464","3,540",,"""IMU""AND""profiling""AND""protection"""
+,,,,,,,"""IMU""""recommendation""""privacy""","IMU&
+recommendation&privacy",578,1,604,902,"6,290",,"""IMU""AND""recommendation""AND""privacy"""
+,,,,,,,"""IMU""""recommendation""""security""","IMU&
+recommendation&security",526,1,650,"1,666","5,730",,"""IMU""AND""recommendation""AND""security"""
+,,,,,,,"""IMU""""recommendation""""fusion""","IMU&
+recommendation&fusion",541,3,933,"1,742","6,020",,"""IMU""AND""recommendation""AND""fusion"""
+,,,,,,,"""IMU""""recommendation""""inference""","IMU&
+recommendation&inference",544,1,624,"1,382","3,700",,"""IMU""AND""recommendation""AND""inference"""
+,,,,,,,"""IMU""""recommendation""""protection""","IMU&
+recommendation&protection",507,0,643,"1,493","4,620",,"""IMU""AND""recommendation""AND""protection"""
+,,,,,,,"""physiological signal""""personalization""""privacy""","physiological signal&
+personalization&privacy",264,0,"2,155","3,093","1,880",,"""physiological signal""AND""personalization""AND""privacy"""
+,,,,,,,"""physiological signal""""personalization""""security""","physiological signal&
+personalization&security",232,0,"1,718","3,630","1,240",,"""physiological signal""AND""personalization""AND""security"""
+,,,,,,,"""physiological signal""""personalization""""fusion""","physiological signal&
+personalization&fusion",256,2,"2,471","3,312","1,910",,"""physiological signal""AND""personalization""AND""fusion"""
+,,,,,,,"""physiological signal""""personalization""""inference""","physiological signal&
+personalization&inference",268,0,"1,817","3,844","1,510",,"""physiological signal""AND""personalization""AND""inference"""
+,,,,,,,"""physiological signal""""personalization""""protection""","physiological signal&
+personalization&protection",226,0,"2,094","3,574","1,010",,"""physiological signal""AND""personalization""AND""protection"""
+,,,,,,,"""physiological signal""""personalized""""privacy""","physiological signal&
+personalized&privacy",373,2,"2,155","3,093","5,980",,"""physiological signal""AND""personalized""AND""privacy"""
+,,,,,,,"""physiological signal""""personalized""""security""","physiological signal&
+personalized&security",310,4,"1,718","3,630","4,010",,"""physiological signal""AND""personalized""AND""security"""
+,,,,,,,"""physiological signal""""personalized""""fusion""","physiological signal&
+personalized&fusion",399,7,"2,471","3,312","6,350",,"""physiological signal""AND""personalized""AND""fusion"""
+,,,,,,,"""physiological signal""""personalized""""inference""","physiological signal&
+personalized&inference",368,1,"1,817","3,844","4,200",,"""physiological signal""AND""personalized""AND""inference"""
+,,,,,,,"""physiological signal""""personalized""""protection""","physiological signal&
+personalized&protection",293,1,"2,094","3,574","3,400",,"""physiological signal""AND""personalized""AND""protection"""
+,,,,,,,"""physiological signal""""user model""""privacy""","physiological signal&
+user model&privacy",65,0,68,64,106,,"""physiological signal""AND""user model""AND""privacy"""
+,,,,,,,"""physiological signal""""user model""""security""","physiological signal&
+user model&security",66,0,49,54,70,,"""physiological signal""AND""user model""AND""security"""
+,,,,,,,"""physiological signal""""user model""""fusion""","physiological signal&
+user model&fusion",64,0,67,60,113,,"""physiological signal""AND""user model""AND""fusion"""
+,,,,,,,"""physiological signal""""user model""""inference""","physiological signal&
+user model&inference",66,0,59,99,88,,"""physiological signal""AND""user model""AND""inference"""
+,,,,,,,"""physiological signal""""user model""""protection""","physiological signal&
+user model&protection",63,0,37,49,35,,"""physiological signal""AND""user model""AND""protection"""
+,,,,,,,"""physiological signal""""adaptation""""privacy""","physiological signal&
+adaptation&privacy",349,1,"1,518","2,907","5,190",,"""physiological signal""AND""adaptation""AND""privacy"""
+,,,,,,,"""physiological signal""""adaptation""""security""","physiological signal&
+adaptation&security",302,1,"1,198","3,629","3,280",,"""physiological signal""AND""adaptation""AND""security"""
+,,,,,,,"""physiological signal""""adaptation""""fusion""","physiological signal&
+adaptation&fusion",360,12,"2,525","4,032","6,580",,"""physiological signal""AND""adaptation""AND""fusion"""
+,,,,,,,"""physiological signal""""adaptation""""inference""","physiological signal&
+adaptation&inference",368,7,"2,037","4,532","4,870",,"""physiological signal""AND""adaptation""AND""inference"""
+,,,,,,,"""physiological signal""""adaptation""""protection""","physiological signal&
+adaptation&protection",283,0,"1,724","4,182","3,310",,"""physiological signal""AND""adaptation""AND""protection"""
+,,,,,,,"""physiological signal""""profiling""""privacy""","physiological signal&
+profiling&privacy",200,0,"1,609","1,388","1,120",,"""physiological signal""AND""profiling""AND""privacy"""
+,,,,,,,"""physiological signal""""profiling""""security""","physiological signal&
+profiling&security",192,0,"1,393","1,787",771,,"""physiological signal""AND""profiling""AND""security"""
+,,,,,,,"""physiological signal""""profiling""""fusion""","physiological signal&
+profiling&fusion",195,0,"2,408","1,692","1,260",,"""physiological signal""AND""profiling""AND""fusion"""
+,,,,,,,"""physiological signal""""profiling""""inference""","physiological signal&
+profiling&inference",198,0,"1,858","2,171",934,,"""physiological signal""AND""profiling""AND""inference"""
+,,,,,,,"""physiological signal""""profiling""""protection""","physiological signal&
+profiling&protection",183,1,"2,576","2,512",969,,"""physiological signal""AND""profiling""AND""protection"""
+,,,,,,,"""physiological signal""""recommendation""""privacy""","physiological signal&
+recommendation&privacy",256,0,"1,312","1,808","1,670",,"""physiological signal""AND""recommendation""AND""privacy"""
+,,,,,,,"""physiological signal""""recommendation""""security""","physiological signal&
+recommendation&security",244,0,"1,060","2,068","1,210",,"""physiological signal""AND""recommendation""AND""security"""
+,,,,,,,"""physiological signal""""recommendation""""fusion""","physiological signal&
+recommendation&fusion",258,2,"1,257","1,806","1,690",,"""physiological signal""AND""recommendation""AND""fusion"""
+,,,,,,,"""physiological signal""""recommendation""""inference""","physiological signal&
+recommendation&inference",250,0,"1,203","2,234","1,330",,"""physiological signal""AND""recommendation""AND""inference"""
+,,,,,,,"""physiological signal""""recommendation""""protection""","physiological signal&
+recommendation&protection",229,0,"1,129","2,221",955,,"""physiological signal""AND""recommendation""AND""protection"""
+,,,,,,,"""context- aware""""personalization""""privacy""","context- aware&
+personalization&privacy","2,073",82,"4,774","10,021","17,900",,"""context- aware""AND""personalization""AND""privacy"""
+,,,,,,,"""context- aware""""personalization""""security""","context- aware&
+personalization&security","1,429",43,"4,075","11,146","16,600",,"""context- aware""AND""personalization""AND""security"""
+,,,,,,,"""context- aware""""personalization""""fusion""","context- aware&
+personalization&fusion","1,205",30,"3,600","6,376","14,800",,"""context- aware""AND""personalization""AND""fusion"""
+,,,,,,,"""context- aware""""personalization""""inference""","context- aware&
+personalization&inference","1,723",31,"4,136","10,845","16,300",,"""context- aware""AND""personalization""AND""inference"""
+,,,,,,,"""context- aware""""personalization""""protection""","context- aware&
+personalization&protection","1,202",7,"2,972","8,564","15,000",,"""context- aware""AND""personalization""AND""protection"""
+,,,,,,,"""context- aware""""personalized""""privacy""","context- aware&
+personalized&privacy","3,154",164,"4,774","10,021","25,200",,"""context- aware""AND""personalized""AND""privacy"""
+,,,,,,,"""context- aware""""personalized""""security""","context- aware&
+personalized&security","2,198",122,"4,075","11,146","20,700",,"""context- aware""AND""personalized""AND""security"""
+,,,,,,,"""context- aware""""personalized""""fusion""","context- aware&
+personalized&fusion","1,941",96,"3,600","6,376","19,000",,"""context- aware""AND""personalized""AND""fusion"""
+,,,,,,,"""context- aware""""personalized""""inference""","context- aware&
+personalized&inference","2,678",92,"4,136","10,845","17,700",,"""context- aware""AND""personalized""AND""inference"""
+,,,,,,,"""context- aware""""personalized""""protection""","context- aware&
+personalized&protection","1,685",40,"2,972","8,564","18,200",,"""context- aware""AND""personalized""AND""protection"""
+,,,,,,,"""context- aware""""user model""""privacy""","context- aware&
+user model&privacy",321,0,303,485,"3,420",,"""context- aware""AND""user model""AND""privacy"""
+,,,,,,,"""context- aware""""user model""""security""","context- aware&
+user model&security",266,0,267,403,"2,440",,"""context- aware""AND""user model""AND""security"""
+,,,,,,,"""context- aware""""user model""""fusion""","context- aware&
+user model&fusion",225,0,215,244,"1,900",,"""context- aware""AND""user model""AND""fusion"""
+,,,,,,,"""context- aware""""user model""""inference""","context- aware&
+user model&inference",305,0,290,649,"2,600",,"""context- aware""AND""user model""AND""inference"""
+,,,,,,,"""context- aware""""user model""""protection""","context- aware&
+user model&protection",226,0,167,297,"1,190",,"""context- aware""AND""user model""AND""protection"""
+,,,,,,,"""context- aware""""adaptation""""privacy""","context- aware&
+adaptation&privacy","2,842",163,"5,164","11,460","24,300",,"""context- aware""AND""adaptation""AND""privacy"""
+,,,,,,,"""context- aware""""adaptation""""security""","context- aware&
+adaptation&security","2,361",235,"5,563","14,452","23,100",,"""context- aware""AND""adaptation""AND""security"""
+,,,,,,,"""context- aware""""adaptation""""fusion""","context- aware&
+adaptation&fusion","2,105",207,"6,619","11,016","21,900",,"""context- aware""AND""adaptation""AND""fusion"""
+,,,,,,,"""context- aware""""adaptation""""inference""","context- aware&
+adaptation&inference","3,045",193,"7,880","16,730","25,200",,"""context- aware""AND""adaptation""AND""inference"""
+,,,,,,,"""context- aware""""adaptation""""protection""","context- aware&
+adaptation&protection","1,702",58,"3,856","10,471","18,800",,"""context- aware""AND""adaptation""AND""protection"""
+,,,,,,,"""context- aware""""profiling""""privacy""","context- aware&
+profiling&privacy","1,185",26,"4,961","5,642","17,000",,"""context- aware""AND""profiling""AND""privacy"""
+,,,,,,,"""context- aware""""profiling""""security""","context- aware&
+profiling&security","1,084",27,"5,074","6,534","16,400",,"""context- aware""AND""profiling""AND""security"""
+,,,,,,,"""context- aware""""profiling""""fusion""","context- aware&
+profiling&fusion",865,17,"4,645","3,833","11,700",,"""context- aware""AND""profiling""AND""fusion"""
+,,,,,,,"""context- aware""""profiling""""inference""","context- aware&
+profiling&inference","1,159",14,"5,992","7,027","14,900",,"""context- aware""AND""profiling""AND""inference"""
+,,,,,,,"""context- aware""""profiling""""protection""","context- aware&
+profiling&protection",889,2,"3,709","5,201","12,300",,"""context- aware""AND""profiling""AND""protection"""
+,,,,,,,"""context- aware""""recommendation""""privacy""","context- aware&
+recommendation&privacy","2,271",70,"4,956","7,698","18,400",,"""context- aware""AND""recommendation""AND""privacy"""
+,,,,,,,"""context- aware""""recommendation""""security""","context- aware&
+recommendation&security","1,831",60,"4,962","8,831","20,100",,"""context- aware""AND""recommendation""AND""security"""
+,,,,,,,"""context- aware""""recommendation""""fusion""","context- aware&
+recommendation&fusion","1,691",83,"3,773","4,874","17,300",,"""context- aware""AND""recommendation""AND""fusion"""
+,,,,,,,"""context- aware""""recommendation""""inference""","context- aware&
+recommendation&inference","2,382",60,"4,977","8,968","18,500",,"""context- aware""AND""recommendation""AND""inference"""
+,,,,,,,"""context-aware""""recommendation""""protection""","context-aware&
+recommendation&protection","1,406",19,"3,607","6,840","16,400",,"""context-aware""AND""recommendation""AND""protection"""
