@@ -1,0 +1,20 @@
+stage,count,note
+records_ACM,2318,focused query
+records_IEEE,2904,focused query
+records_ScienceDirect,1577,focused query
+records_SpringerLink,1236,focused query
+records_GoogleScholar,600,top-ranked results
+records_total,8635,
+duplicates_removed,2523,by DOI then normalized title
+title_abstract_screened,6112,kappa=0.78
+title_abstract_excluded,5534,
+full_text_assessed,578,kappa=0.84
+full_text_excluded,439,see exclusion_reasons.csv
+snowballing_added,33,backward and forward
+final_corpus,172,
+final_dataset_papers,51,
+final_method_papers,121,
+primary_stage_curation,58,
+primary_stage_modeling,54,
+primary_stage_actuation,29,
+primary_stage_protection,31,
