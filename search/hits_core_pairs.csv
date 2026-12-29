@@ -1,0 +1,37 @@
+G1,G2,ACM,IEEE,ScienceDirect,SpringerLink,GoogleScholar
+sensor,personalization,4046,410,60764,202492,33800
+sensor,personalized,8923,2810,60764,202492,353000
+sensor,user model,629,19,1146,1720,6990
+sensor,adaptation,11415,10736,147974,379275,1000000+
+sensor,profiling,3424,792,427054,231708,273000
+sensor,recommendation,5227,938,116232,196418,177000
+wearable,personalization,3355,395,41802,65773,30900
+wearable,personalized,7044,2907,41802,65773,201000
+wearable,user model,457,6,486,638,3710
+wearable,adaptation,5062,1633,51668,60427,117000
+wearable,profiling,1568,125,164354,32560,25400
+wearable,recommendation,2875,272,69212,37795,44100
+mobile sensing,personalization,246,5,506,1158,2520
+mobile sensing,personalized,480,28,506,1158,7200
+mobile sensing,user model,57,0,15,39,274
+mobile sensing,adaptation,363,43,505,1199,7930
+mobile sensing,profiling,150,5,786,566,2620
+mobile sensing,recommendation,230,10,523,691,4000
+IMU,personalization,809,26,2025,7892,7020
+IMU,personalized,1526,134,2025,7892,18900
+IMU,user model,166,0,33,60,512
+IMU,adaptation,1583,387,4341,12131,25200
+IMU,profiling,575,12,5537,4750,12700
+IMU,recommendation,698,9,2435,4840,15500
+physiological signal,personalization,332,6,6275,10500,3170
+physiological signal,personalized,580,53,6275,10500,12200
+physiological signal,user model,73,0,115,155,212
+physiological signal,adaptation,507,55,6023,12085,13000
+physiological signal,profiling,219,2,8227,5645,2800
+physiological signal,recommendation,298,3,3485,5709,3400
+context-aware,personalization,3373,360,9136,22960,19900
+context-aware,personalized,5857,1092,9136,22960,41600
+context-aware,user model,450,5,612,1081,6740
+context-aware,adaptation,5494,1641,13609,32671,47400
+context-aware,profiling,1636,132,11833,12948,19600
+context-aware,recommendation,4639,936,10744,18041,40100
