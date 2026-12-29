@@ -1,0 +1,565 @@
+Single|Multiple,Dataset,Source,Type ,Modality/Sensor,Label,Info,Scale,Time Interval,Range/Scale,Down-Stream Tasks
+"Single 
+Type",CODE-15%,clinical,Physiological,ECG,"disease and mortality labels
+i.e. hazard ratios(HR): 
+low[0.74, 0.83], high[1.69, 1.90]",raw ECG (ECG-age) can be a measure of cardiovascular health,"346k exams, 
+233,770 patients, 
+341,292 samples",2.5ms (400Hz),±5 mV ,"cardiovascular health, mortality prediction"
+,SaMi-Trop,clinical,Physiological,ECG,"mortality labels
+death"": true if the patient dies in the follow-up time
+""timey"": if the patient dies it is the time to the death of the patient. If not, it is the follow-up time","normal_ecg"": True if the patient has a normal ECG","1,959 patients, 
+1,631 samples",2.5ms (400Hz),±5 mV ,"mortality prediction(nn_predicted_age, like 51.09311 or 76.923935)"
+,IKEM,clinical,Physiological,ECG,"------
+w/o label",12-lead ECG recordings,"30,290 patients,
+98,130 samples",2ms (500Hz),±5 mV ,cardiology or diabetology research
+,,,,AR,,Atrial Rate (AR) 心房率,,1min,60 – 100 bpm,
+,,,,VR,,Ventricular Rate (VR) 心室率,,1min,60 – 100 bpm,
+,PhysioNet,clinical,Physiological,ECG,"disease label and report
+A large database, containing most of the clinical datasets like MIMIC and Biobank",raw ECG (ECG-age) can be a measure of cardiovascular health,45k patients,2.5ms (400Hz),±5 mV ,"clinical research 
+disease prediction
+clinical care,
+research, education, and technology development"
+,NSRR,clinical,Physiological,PSG,"sleep reports
+[Name, Type, Unit, Min, Max, Version, etc.]",Polysomnography recordings,"26808 participants,
+31166 signal files --- European Data Format (EDF)",1min,"study identifiers, signal channel names, signal units, and signal minimums and maximums ",sleep research
+,,,,SpO2,,Blood oxygen saturation (SpO2) is the percentage of your blood that’s saturated with or contains oxygen,,1 day,95% - 100%,
+,,,,blood pressure,,diatolic and systolic blood pressure,,1min,"diatolic: 4 - 132 
+systolic: 52 - 221
+(millimeters of mercury)",
+,,,,HR,,heart rate,,1min,37-217 bpm,
+,,,,ECG,,raw ECG (ECG-age) can be a measure of cardiovascular health,,2.5ms (400Hz),±5 mV ,
+,VV,clinical,Physiological,HR,"1. Skin color label
+[1, 6], 
+especially Fitzpatrick skin types 4, 5 and 6
+2. location label
+[KU, KUL, B, WZC and T] means have natural light sources
+[KLL, KL] means don’t have any natural light",heart rate,"850 participants,
+two 30 second uncompressed videos/participant,
+",1s (1Hz),37-217 bpm,remote vital sign measurement 
+,,,,blood pressure,,"Omron M7 device, measure once for every participant during the recording.",,30s,"systolic BP: [100, 200] mmHg
+diastolic BP: [50, 130] mmHg",
+,,,,SpO2,,Blood oxygen saturation (SpO2) is the percentage of your blood that’s saturated with or contains oxygen,,1s (1Hz),95% - 100%,
+,,,,PPG,,"Contec CMS50D+ a.k.a CMS50D-PLUS,
+PPG waveform",,16.7 ms (60Hz),0–4095(12‑bit ADC),
+,PPG-BP,clinical,Physiological,BP,"disease labels
+[CVD(cardiovascular), hypertension and diabetes]",blood pressure,"219 patients,
+20–89 years
+657 data segments",1s (1Hz),"systolic BP: [100, 200] mmHg
+diastolic BP: [50, 130] mmHg",study early and noninvasive screening of common CVD such as hypertension and other related CVD diseases such as diabetes
+,,,,HR,,heart rate,,1min,37-217 bpm,
+,,,,PPG,,PPG waveform,,1s (1Hz),0–4095(12‑bit ADC),
+,PulseDB,clinical,Physiological,ECG,"blood pressure labels
+used a 1D-modified ResNet-18 (50) to estimate the SBP or DBP labels from the ECG and PPG signals in each segment",raw ECG (ECG-age) can be a measure of cardiovascular health,"5,361 patients(3,013 male, 2,348 female),
+5,245,454 high-quality 10-s segments,
+14,570 h,
+age: 60.87 ± 15.58",8ms(125Hz),±5 mV ,"cuff-less blood pressure estimation,
+sequence-to-label estimation of SBP/DBP, 
+sequence-to-sequence estimation of ABP,
+beat-to-beat estimation of SBP/DBP"
+,,,,ABP,,diatolic and systolic blood pressure,,8ms(125Hz),"SBP: 121.42 ± 22.10 mmHg
+DBP: 61.87 ± 13.01 mmHg",
+,,,,PPG,,PPG waveform,,8ms(125Hz),0–4095(12‑bit ADC),
+,MESA,clinical,Physiological,"
+ECG
+","sleep labels
+Multi-Ethnic Study of Atherosclerosis Sleep Cohort:
+15.0% of individuals had severe SDB (apnea-hypopnea index [AHI] ≥ 30); 
+30.9% short sleep duration (< 6 h); 
+6.5% poor sleep quality (sleep efficiency < 85%); 
+13.9% had daytime sleepiness",Electrocardiogram,"2,230 patients,
+aged 54-93,
+2010 - 2013,",2ms (500Hz),0.05–3mV,"sleep related research from different condition, like different race/ethnicity/body mass index"
+,,,,"
+PPG
+",,Photoplethysmogram,,16.7ms(60Hz),0–4095(12bit CMS‑50D),
+,,,,"
+EEG
+",,Electroencephalogram,,4ms(250Hz),±10–100µV(scalp),
+,HiRID,clinical,Physiological,HR,"1. disease label 
+[circulatory failure, etc.]
+2. alarm label
+[positive: circulatory failure (CF) will occur within the next 8 h, negative: circulatory failure will not occur within the next 8 h]",heart rate,"33,905 patients,
+2008–2016,
+55,602 visits",1min,37-217 bpm,early recognition and alarms of patient deterioration
+,,,,Lactate,,Serum lactate: Reflects tissue hypoxia and anaerobic metabolic state. Commonly used in monitoring of shock and sepsis.,,1min,"0.5 – 2.0 	mmol/L (normal), 
+>2.0 mmol/L (abnormal)",
+,,,,INR,,International Normalized Ratio,,1min,"0.8 – 1.2 (normal) 
+>1.5 (抗凝中)",
+,,,,RASS,,Richmond Agitation-Sedation Scale,,1min,-5 (unarousable) to +4 (combative),
+,,,,SG,,Serum glucose,,1min,"70 – 110 mg/dL (空腹) 
+70 – 180 mg/dL(ICU允许)",
+,,,,BP,,diatolic and systolic blood pressure,,8ms(125Hz),"SBP: 121.42 ± 22.10 mmHg
+DBP: 61.87 ± 13.01 mmHg",
+,,,,SpO2,,Blood oxygen saturation (SpO2) is the percentage of your blood that’s saturated with or contains oxygen,,1s (1Hz),95% - 100%,
+,EHRSHOT,clinical,Physiological,HR,"electronic health records (EHRs)
+[demographics (e.g. age, sex, race), diagnoses, procedures, laboratory results, medication prescriptions, and other coded clinical observations]",heart rate,"6,739 visits,
+1990–2023,
+921,499 visits (all encounters, not restricted to ED or ICU),
+41.6 million coded observations (e.g. diagnoses, procedures, medications, lab results, etc.)",1min,37-217 bpm,"ML in healthcare,
+(few-shot) clinical prediction tasks"
+,,,,BP,,diatolic and systolic blood pressure,,8ms(125Hz),"SBP: 121.42 ± 22.10 mmHg
+DBP: 61.87 ± 13.01 mmHg",
+,,,,Chest X-Ray,,Chest X-Ray image,,when admission,res: 512×512,
+,,,,SpO2,,Blood oxygen saturation (SpO2) is the percentage of your blood that’s saturated with or contains oxygen,,1s (1Hz),95% - 100%,
+,VTaC,clinical,Physiological,"
+ECG
+","ICU alarm labels
+Total Alarm Events: [Uncertain, Reject, True, False]
+Final (T/F) Events Included: Percent True Alarms",Electrocardiogram,"2k patients,
+over 5,000 waveform recordings,
+",2ms (500Hz),0.05–3mV,False arrhythmia alarms in intensive care units (ICUs) 
+,,,,PPG,,Photoplethysmogram,,16.7ms(60Hz),0–4095(12bit CMS‑50D),
+,,,,ABP,,diatolic and systolic blood pressure,,1s (1Hz),"SBP: 121.42 ± 22.10 mmHg
+DBP: 61.87 ± 13.01 mmHg",
+,UCSF-PPG,wearable,Physiological,PPG,"diabetes labels
+lower < 70
+正常/空腹(70–100 mg/dL)
+higher >126",smartphone PPG measurements ,"54k participants, 2.6 million PPG recordings",10ms(100Hz),"0 - 262,143(18-bit)","diabetes prediction, healthcare"
+,TUH-EEG,clinical,Physiological,EEG,"1. seizure labels and reports
+[TRUE, FALSE], accuracy
+2. Sensitivity as a function of delay
+[0,320]s
+3. False alarm rate as a function of delay
+[0,320]s",Electroencephalogram,"16k,
+60,000 EEGs spanning the years from 2002",4ms(250Hz),±10–100µV(scalp),"accurate detection of seizure events
+Low Latency Real-Time Seizure Detection"
+,emg2pose,wearable,Physiological,EMG,"gesture labels
+[left, right] hand
+[counting up/down, wiggling]","Surface electromyography (sEMG) recordings, motion-capture recordings of the hands","193 participants, 370h, 25k samples(25,253 HDF5 files)",0.5ms(2kHz),±5 V,hand gesture prediction and recognition
+,emg2qwerty,wearable,Physiological,EMG,"typing labels, i.e. prompted text
+[left, right] hand
+[the quick brown fox]",surface electromyography (sEMG) recordings while touch typing on a QWERTY keyboard,"108 participants, 1k samples(1136 HDF5), 346h",0.5ms(2kHz),±5 V,gestures recognition
+,FEEL,wearable,Physiological,PPG,"emotion labels
+[not good, good] mapping [0,1]","Best-performing model and corresponding F1 score for valence classification across all datasets and modalities (EDA, PPG, EDA+PPG)","across 19 datasets, like EmoWear",,0 - 1 ,Emotion recognition
+,,,,EDA,,,,,,
+,Capture-24,wearable,Motion,IMU(Acc),"activity labels
+(human motion activities in daily living)
+[sleep, run, walk, etc.]",Tri-axial direction and magnitude of acceleration,"151 participants,",10ms​ (100Hz),±8g (m/s²),HAR
+,HUNT4,wearable,Motion,IMU(Acc),"activity
+[run, walk, etc.]",unlabeled accelerometer data,"35k participants, millions of hours of physical activity data",ms​(Hz),±8g (m/s²),HAR
+,COVID-19 Sounds,wearable,Context,breathing,"disease labels [cough, asthma, COPD, lung illnesses, other long-term chronic diseases]","to detect the respiratory rate while sleeping, use like microphone","53k audio samples (552h+), 36k participants ",62.5µs (16KHz),±32768 (PCM 16 bit),Respiratory Symptoms and COVID-19 prediction
+,,,,cough,,,,,,
+,,,,voice recordings,,,,,,
+,HHAR,wearable,Motion,"
+acc
+","Activity label 
+[sleep, lie, etc.] ","4 smartwatches (2 LG watches, 2 Samsung Galaxy Gears)
+8 smartphones (2 Samsung Galaxy S3 mini, 2 Samsung Galaxy S3, 2 LG Nexus 4, 2 Samsung Galaxy S+)","9 participants
+43930257 instances
+",10ms(100Hz),±2g (m/s²),HAR
+,,,Motion,"
+gyro
+",,,,5ms(200Hz),±200 °/s,
+,WISDM,wearable,Motion,Acc,"Activity label 
+[walk, sleep. etc.]","raw/phone/accel: 4,804,403
+raw/watch/accel: 3,777,046","51 subjects,
+18 diverse activities of daily living, * 3min
+total 51*18*3 min data,
+15,630,426 raw measurements",50ms (20Hz),±2g (m/s²),Mental Health
+,,,Motion,Gyro,,"raw/phone/gyro: 3,608,635
+raw/watch/gyro: 3,440,342",,50ms (20Hz),±200 °/s,
+,UCI-HAR,wearable,Motion,"
+acc
+","Activity label  
+[WALKING, WALKING_UPSTAIRS, WALKING_DOWNSTAIRS, SITTING, STANDING, LAYING] ",Tri-axial direction and magnitude of acceleration,"30 volunteers 
+age 19-48 
+wearing a smartphone (Samsung Galaxy S II) on the waist",,,
+,,,Motion,gyro,,Rate of rotation around phone's 3 axes.,,,,
+,Geocomp,wearable,Position,Beidou(baidu map),"geographic labels
+like landmarks, environmental features, and spatial relationships",recording collected from online,"740k participants, 25 million metadata records, 2.7 million geo-tagged locations",ms(Hz),"Lat: [-90,90], Lng: [-180,180]",Image Geolocation
+,,,Position,GPS(google map),,,,ms(Hz),"Lat: [-90,90], Lng: [-180,180]",
+"Multiple 
+Types",DWB ,wearable,Physiological,PPG,"daily intensive (EMA)ecological momentary assessments
+[stress, mood, insomnia, physical activity, and sleep(sleep stages, duration and quality)]",Photoplethysmography,"4182 participants
+4 weeks
+Fitbit device",10ms(100Hz),0-2w6(18-bit),health and well-being
+,,,Physiological,heart rate,,photoplethysmography-based heart rate measurements,,1min,50-60bpm,
+,,,Physiological,temperature,,skin temperature during sleep,,1min,30 - 40°C,
+,,,Physiological,SpO2,,blood oxygen saturation during sleep,,1min,95% - 100%,
+,,,Motion,accelerometer,,Tri-axial direction and magnitude of acceleration,,25ms (40Hz),±2g (m/s²),
+,,,Context,steps,,accelerometer-based measures of steps,,1day,0-3w,
+,,,Context,sleep,,"sleep stages, duration and quality",,1day,0-10 h,
+,,,Position,altitude,,number of floors climbed,,1day,"[-100000, 100000]m",
+,MMASH,wearable,Physiological,heart rate,"saliva bio-markers (i.e.cortisol and melatonin)  唾液生物标志物（如皮质醇和褪黑素）  
+activity log
+physical activity and psychological characteristics (i.e., anxiety status, stress events and emotions)",photoplethysmography-based heart rate measurements,"22 participants
+24h",1min,50-60bpm,"test the correlations between physical activity, sleep quality, and psychological characteristics."
+,,,Motion,accelerometer,,Tri-axial direction and magnitude of acceleration,,25ms (40Hz),±2g (m/s²),
+,,,Context,"activity and psychological characteristics (i.e., anxiety status, stress events and emotions)",,"physical activity and psychological characteristics (i.e., anxiety status, stress events and emotions)",,1 day,,
+,,,Context,sleep,,"sleep stages, duration and quality",,1 day,"[-100000, 100000]m",
+,PH-LLM,wearable,Physiological,Heart Rate,"Q&A for sleep and fitness
+like Total exercise time
+like Overall sleep score
+like sleep start time
+like sleep efficiency
+Insight: Inconsistent training intensities and rest days might stress the body reducing positive fitness outcomes.",bpm  beats per minute,"629 MCQ for sleep exams, 
+99 MCQ for fitness exams,
+4163 participants,
+>=15 days ",1s (1Hz),50 - 60 bpm,"Q&A for sleep and fitness,
+HAR"
+,,,Physiological,Heart Rate Variability,,"HRV RMSSD, heart rate variability root mean square of successive differences",,1ms,8-56 ms,
+,,,Motion,ACC,,Tri-axial direction and magnitude of acceleration,,1ms (1kHZ),±2g (m/s²),
+,,,Context,Sleep Duration,,filtered from  Google Digital Wellbeing (DWB) study dataset,,1min,03:52 - 07:57,
+,,,Context,Steps Count,,steps in a day,,1s (1Hz),50 - 3w steps/day,
+,UK-Biobank,clinical,Physiological,ECG,"1. disease label
+[Diabetes mellitus, COPD, Lung cancer, Parkinson’s disease, etc.]
+2. Questionnaire and interview
+[Family history and early life exposures, Lifestyle, etc.]",ECG (electrocardiogram) waveforms,"over 500k participants,
+2006–2010",4ms (250Hz),±5 mV ,"health-related research, like diseases prediction"
+,,clinical,Physiological,PPG,,PPG (photoplethysmogram) waveforms,,10ms(100Hz),"0 - 262,143(18-bit)",
+,,clinical,Physiological,HR,,heart rate,,1min,60 – 100 bpm,
+,,clinical,Physiological,BP,,blood pressure,,1min,"SBP：[90,120] mmHg
+DBP：[60,80] mmHg
+Mean ABP(MAP)：[70,100] mmHg",
+,,clinical,Context,Eye examination,,"Refractive index, intraocular pressure; acuity; retinal photograph; optical coherence tomography",,per exam,"Refractive Error (Manifest Refraction): −6 ~ +4 D
+IOP (Intraocular Pressure): 10 – 21 mmHg",
+,,wearable,Motion,IMU(accelerometry),,"Wrist-worn tri-axial accelerometers record information on type, intensity, and duration of physical activity.",100k participants,1ms (1kHZ),±2g (m/s²),
+,NHANES,clinical,Physiological,blood pressure,"Survey, like health status [good, not good, excellent, very good, fair, or poor]","height, weight, blood pressure, and the collection of blood and urine specimens for laboratory testing.","5k participants,
+ 2015–2018",1min,"SBP：[90,120] mmHg
+DBP：[60,80] mmHg
+Mean ABP(MAP)：[70,100] mmHg",health-related research
+,,clinical,Physiological,urine specimens,,,,per exam,"Color: [Pale yellow, clear]
+Urine pH: [4.5 – 8]
+etc.",
+,,wearable,------,------,,there's no wearable sensor after deep searching in paper,,------,------,
+,eICU,clinical,"
+Physiological
+",HR,"1. survey/report
+[APACHE: Admission diagnoses and other APACHE information, Care documentation: Medications taken prior to unit admission, Care documentation: Structured list detailing patient's health status prior to presentation in the unit., etc.]
+2. APACHE system info: disease labels
+[Sepsis, pulmonary, Infarction, acute myocardial (MI) CVA, cerebrovascular accident/stroke, etc.]",Heart rate,"139,367 patients,
+335 ICUs at 208 US hospitals,
+2014–2015,
+200,859 visits/admissions","1–2hours (charted), 5minutes (monitor)",60 – 100 bpm​ ,"development of machine learning algorithms, 
+decision support tools, 
+clinical research,
+management of critically ill patients,
+respiratory care"
+,,,"
+Physiological
+",BP,,"[Invasive mean, Invasive systolic, Invasive diastolic] blood pressure",,5mins,"SBP：[90,120] mmHg
+DBP：[60,80] mmHg
+Mean ABP(MAP)：[70,100] mmHg",
+,,,"
+Physiological
+",SaO₂ / SpO₂,,Peripheral oxygen saturation,,5mins,95% – 100%,
+,,,Physiological,etco2,,"End tidal carbon dioxide concentration(呼气末二氧化碳, 反映通气情况)",,8ms (125Hz),35 – 45 mmHg​,
+,,,Physiological,icp,,Intracranial pressure(颅内压),,8ms (125Hz),5 – 15 mmHg​,
+,,,Physiological,ECG,,"ST level​ [st1, st2, st3]",,4ms (250Hz),±5 mV ,
+,,,Physiological,TEMP,,Temperature,,5mins,36.1°C – 37.2°C​,
+,,,Context,RESP,,"Respiration rate, breaths/min",,5mins,12 – 20 rpm​,
+,AmsterdamUMCdb,clinical,Physiological,HR,"survey/report
+[gender, age, admission time, admission type[Surgical, Urgent], Reason for admission[Cardiothoracic surgery, Sepsis, Respiratory failure, etc.], death time[at unit discharge, < 1 yr after discharge]]",Heart rate,"20,109 patients,
+2003–2016,
+23,106 visits",1min,60 – 100 bpm​ ,"Critical care medicine research,
+machine learning algorithms"
+,,,,ECG,,ST segments,,4ms (250Hz),±5 mV ,
+,,,,icp,,Intracranial pressure（颅内压）,,8ms (125Hz),5 – 15 mmHg​,
+,,,,TEMP,,blood temperature,,1min,36.1°C – 37.2°C​,
+,,,,BP,,"[Invasive mean, Invasive systolic, Invasive diastolic] blood pressure",,1min,"SBP：[90,120] mmHg
+DBP：[60,80] mmHg
+Mean ABP(MAP)：[70,100] mmHg",
+,,,,SpO2,,Peripheral oxygen saturation,,1min,95% – 100%,
+,,,Context,RR,,respiration rate,,1min,12 – 20 rpm​,
+,MIMIC-IV,clinical,Physiological,ECG,"1. report 
+like,  PMH (Past Medical History)
+2. [medicine, exam] record
+[patient measurements, orders, diagnoses, procedures, treatments, and deidentified free-text clinical notes]",ECG (electrocardiogram) waveforms,"364,627 patients,
+between 2008 and 2019,
+546,028 hospitalizations,
+94,458 unique ICU stays
+",4ms (250Hz),±5 mV ,"clinical care,
+research, education, and technology development"
+,,,Physiological,PPG,,PPG (photoplethysmogram) waveforms,,10ms(100Hz),"0 - 262,143(18-bit)",
+,,,Physiological,ABP,,"systolic blood pressure (SBP), diastolic blood pressure (DBP), mean arterial pressure (MAP)",,1min,"SBP：[90,120] mmHg
+DBP：[60,80] mmHg
+Mean ABP(MAP)：[70,100] mmHg",
+,,,Physiological,chest x-rays,,image,,when admission,res: 512×512,
+,,,Context,breathing(RESP)​,,RESP Rate,,"62.5 µs​(16 kHz ), 1min duration","[12,20]",
+,,,Context,cough,,cough time duration,,62.5 µs​(16 kHz ),0.2–0.5 s,
+,VitalDB,clinical,Physiological,ECG,"surgical report
+[demographic, surgical, anesthetic, preoperative, intraoperative and outcomes]data of the patients",Electrical activity of the heart (mV waveform),"high-resolution multi-parameter data from 6,388 cases,
+557,622 data tracks,
+",2ms (500 Hz),0.05 – 3 mV,biosignal analysis
+,,,Physiological,capnography/ End‑Tidal CO₂(EtCO₂)​,,CO₂ concentration in exhaled air (mmHg or %),,2ms (500 Hz),"[35,45] mmHg
+≈4.6–6% CO₂",
+,,,Physiological,Temp,,Core or skin body temperature (°C / °F),,1min,36.0 – 37.2 ℃,
+,,,Physiological,HR,,Number of heartbeats per minute (bpm),,1min,60 – 100 bpm,
+,,,Physiological,PPG,,Blood volume pulse measured by light absorption,,2ms (500 Hz),AC≈0.5–5% of DC,
+,,,Physiological,ABP,,Invasive arterial pressure waveform (mmHg),,1min,"SBP：[90,120] mmHg
+DBP：[60,80] mmHg
+Mean ABP(MAP)：[70,100] mmHg",
+,,,Context,breathing(RESP)​,,Breath rate from impedance or chest belt (breaths/min),,"62.5 µs​(16 kHz ), 1min",12–20 /min,
+,,,Context,cough,,Audio recording of cough episodes (waveform + label),,62.5 µs​(16 kHz ),0.2–0.5 s,
+,,,Context,voice recordings,,"Audio signal of spoken, Voice / Speech Recording​",,62.5 µs​(16 kHz ),60-80 dB SPL（Sound Pressure Level）,
+,MC-MED,clinical,Physiological,ECG,"medical records/electronic health record (EHR), i.e. free text
+[patient demographics, medical histories, orders, medication administrations, laboratory and imaging results, and visit outcomes]
+PMH (Past Medical History)",ECG (electrocardiogram) waveforms,"118,385 adult ED(Emergency Department) visits,
+from 2020 to 2022,
+70,545 patients",4ms (250Hz),±5 mV ,"ICU disease prediction,
+modern emergency care,
+clinically relevant prediction tasks across different timescales, including patient decompensation, disposition, and ED revisit."
+,,,Physiological,PPG,,PPG (photoplethysmogram) waveforms,,10ms(100Hz),"0 - 262,143(18-bit)",
+,,,Physiological,ABP,,"systolic blood pressure (SBP), diastolic blood pressure (DBP), mean arterial pressure (MAP)",,1min,"SBP：[90,120] mmHg
+DBP：[60,80] mmHg
+Mean ABP(MAP)：[70,100] mmHg",
+,,,Physiological,HR,,heart rate ,,1min,"[60,100] bpm",
+,,,Physiological,SpO2,,oxygen saturation by pulse oximetry,,1min,95% – 100%,
+,,,Physiological,Temp,,temperature in degrees Fahrenheit,,1min,"[30, 40]℃",
+,,,Context,respiration,,"Resp (respiration) waveform,  respiratory rate (RR)",,"62.5 µs​(16 kHz ), 1min duration","[12,20]",
+,Anxiety,wearable,Physiological,ECG,"Two psychological scales/score (Beck Anxiety Inventory 21Qs and Hamilton Anxiety Rating 14Qs Scale) 
+[Low/Mild, Mild–Moderate, Moderate] Anxiety",ECG (electrocardiogram) waveforms,"19 participants (14 males and 5 females),
+aged 18–56,
+watched eight video clips(stimulated anxiety inducing (negative experience) and non-anxiety-inducing events (positive experience))",2ms (500 Hz),"[-5, 5] mV
+
+",anxiety detection/improving/level prediction/management
+,,,Context,RES,,respiration,,2ms (500 Hz),"[-8, 8] mV
+
+",
+,Ego4D,wearable,Motion,Acc,"1. moments [pre, PNR, post]
+2. activity  [football, baseball, etc.]
+3. captions, Diarization of each speaker’s speech activity, Transcription of each speaker’s speech content ",normalized to a flat CSV file per video,"923 participants, 3,670 hours of video,
+74 worldwide locations in 9 different countries,
+Audio 2535 hours, IMU 836 hours",1ms (1kHZ),±2g (m/s²),"first-person perception,
+HAR"
+,,,Motion,Gyro,,normalized to a flat CSV file per video,,1ms (1kHZ),±200 °/s,
+,,,Context,audio,,Audio set to AAC (Advanced Audio Coding 高级音频编码),,31.25µs(32KHz),±32768 (PCM 16 bit),
+,EmoWear,wearable,Motion,Seismocardiography (SCG),"1. emotion labels, from 1 to 9 means negative to positive
+2. self-assessment survey, ""Liking"" from 1 to 9 meaning disliked to liked
+3. activity label, like walkB means begin walk, speechB means begin specch whch will repeat 10 times","bottom of the sternum, the measurement of small cardio-respiratory induced vibrations on the chest wall through Inertial Measurement Units (IMUs)","49 records including mat and the csv packages,
+49 participants,
+38 one-minute-long video clips,
+69h 11min in total",1s (1Hz),±2g (m/s²),"Human Emotion Recognition, 
+Context Awareness,
+HAR"
+,,,Motion,Accelerometer (ACC),,"Sternum, Back, Cup-side, Chest, Wrist (non-dominant hand)",,0.625ms (1600Hz),±2.5g (m/s²),
+,,,Motion,Gyroscope (GYRO),,"Sternum, Back, Cup-side",,4.8ms (280Hz), ±250dps,
+,,,Physiological,Electrocardiography (ECG),,Chest,,4ms (250Hz),±5 mV ,
+,,,Physiological,Blood Volume Pulse (BVP),,Wrist (non-dominant hand),,15.6ms (64Hz),12 or 16 bits,
+,,,Physiological,Respiration (RSP),,Chest,,40ms (25Hz),12 or 16 bits,
+,,,Physiological,Electrodermal Activity (EDA),,Wrist (non-dominant hand),,250ms (4Hz),0.01 - 100 µS ,
+,,,Physiological,BreathRate(BR),,Chest,,1s (1Hz),12 - 20 bpm,
+,,,Physiological,HeartRate(HR),,"Chest, Wrist (non-dominant hand)",,1s (1Hz),50 - 60 bpm,
+,,,Physiological,SkinTemperature(SKT),,Wrist (non-dominant hand),,250ms (4Hz),30 - 40°C,
+,ExtraSensory,wearable,Motion,Accelerometer,"1. human activity labels[running, watching TV, sleeping, washing dishes, etc.]
+2. human location labels[on the bus, in the elevator]",Tri-axial direction and magnitude of acceleration,"308k examples, 60 participants, 20s",25ms (40Hz),±2g (m/s²),"HAR, QA for HAR"
+,,,Motion,Gyroscope,,Rate of rotation around phone's 3 axes.,"291k examples, 57 participants, 20s",25ms (40Hz),±200 °/s,
+,,,Motion,Magnetometer,,Tri-axial direction and magnitude of magnetic field.,"282k examples, 58 participants, 20s",25ms (40Hz),±200 μT ,
+,,,Motion,Watch Accelerometer,,Tri-axial acceleration from the watch.,"210k examples, 56 participants, 20s",40ms (25Hz),±8g (m/s²),
+,,,Motion,Watch Compass,,Watch heading (degrees),"126k examples, 53 participants",whenever changes in 1deg,0–360°,
+,,,Position,Location,,"Latitude, longitude, altitude, speed, accuracies","273k examples, 58 participants",whenever changed enough,"Lat: [-90,90]°, Lng: [-180,180]°, altitude: [-100000, 100000]m",
+,,,Context,Audio,,22kHz for ~20sec. Then 13 MFCC features from half overlapping 96msec frames.,"302k examples, 60 participants, 20s",45.5µs(22kHz),±32768 (PCM 16 bit),
+,,,Context,Phone State and others,,"App status, battery state, WiFi availability, on the phone, Light, air pressure, humidity, temperature, proximity.","308k examples, 60 participants",whenever changed enough,0-10 times a day,
+,K-EmoPhone,wearable,Physiological,HeartRate,"1. smartphone usage logs, like phone usage time
+2. activity [walking, lie down, etc.]
+3. emotion records [-3,3]",heart rate mesured by band,"5582 examples/responses, 
+77 participants, 
+7days",1s (1Hz),50 - 60 bpm,"HAR, human emotions recognition"
+,,,Physiological,SkinTemperature,,temperature of a wrist skin in degrees Clecius,,1s (1Hz),30 - 40°C,
+,,,Physiological,Calorie,,number of calories burned ,,1s (1Hz),1k - 4k kcal,
+,,,Physiological,EDA,,a level of skin resistance in kilo-ohms,,200ms (5Hz),1 - 20 kΩ,
+,,,Physiological,RRL,, beat-to-beat R-R intervals in millisecond,,1ms,300 - 1500 ms,
+,,,Motion,IMU(Acc),,"X, Y, Z axis acceleration of a wristband",,25ms (40Hz),±8g (m/s²),
+,,,Position,location(GPS),,"geographic location(latitude, longitude, altitude)",,3 min or  whenever a 5-meter displacement occurs,"Lat: [-90,90]°, Lng: [-180,180]°, altitude: [-100000, 100000]m",
+,,,Context,WiFi,,info on nearby access points  scanned by the device,,30 min,MAC address (28-bit),
+,,,Context,Step Count,,number of steps recorded,,1s (1Hz),50 - 3w steps,
+,,,Context,Distance and others,,"travel distance/speed/pace and physical activity, battery, screen, power, etc.",,1s (1Hz),m,
+,AI4FoodDB,wearable,Physiological,HeartRate,"1. questionnaire, like ""how do you feel""
+2. smartphone log, like phone useage time or battery
+3. activity [running, walking]
+4. emotion recordings, level from 0 to 3, includes [Depression, Anxiety, Stress]","optical HR sensor to detect HR activity, variability","a large scale database including 10 datasets, like ""4: biomarkers dataset"" and ""9:  emotional state dataset""
+100 overweight and obese participants,
+1 month,
+on wrist",1min,72 ± 11 bpm,"Human Activity Recognition,
+Human Emotion Recognition,
+Healthcare, like BMI (kg/m2)
+QA for healthcare, like multilifeQA
+"
+,,,Physiological,SpO2,,oxygen saturation during sleep activity,,1min,95% - 100%,
+,,,Physiological,EDA,,electrodermal activity (EDA) sensor to detect stress levels,,200ms (5Hz),1 - 20 kΩ,
+,,,Physiological,SkinTemperature,,skin temperature sensor to monitor changes,,1s (1Hz),30 - 40°C,
+,,,Physiological,ECG,,electrocardiogram (ECG) sensor to record heart electricity signals,,4ms (250Hz),±5 mV ,
+,,,Physiological,blood sugar,,"the back of the upper arm, a glucometer sensor",,15min,20-600mg/dL,
+,,,Motion,gyroscope,,gyroscope inertial sensor,,25ms (40Hz),±200 °/s,
+,,,Motion,accelerometer,,accelerometer inertial sensor,,25ms (40Hz),±2g (m/s²),
+,,,Context,airflow,,airflow measurement sensor and microphone to detect the respiratory rate while sleeping,,45.5µs(22kHz),±32768 (PCM 16 bit),
+,,,Context,microphone,,,,,,
+,,,Position,GPS,,Global Positioning System (GPS) and Global’naya Navigatsionnaya Sputnikovaya Sistema (GLONASS) sensors for geolocalization and physical activity detection,,whenever changed enough,"Lat: [-90,90]°, Lng: [-180,180]°, altitude: [-100000, 100000]m",
+,,,Position,GLONASS,,,,,,
+,SensorLM,wearable,Physiological,HeartRate,"1. Statistical [mean, min, max, std]
+The wrist temperatures show a mean of 27.6, a standard
+deviation of 4.2, and a value range of 22.0–34.3
+2. Structural [trend, pattern, fluctuation]
+A spike occurs in the steps readings at minute 840
+3. Semantic [activity, sleep, mood]
+Aerobic Workout during minutes 1127 to 1140",Mean of instantaneous heart rate.,"59.7 million hours(59,749h),
+103,000 people,
+",1s (1Hz),50 - 60 bpm,"Human Activity Recognition,
+Sensor2Text, Text2Sensor,
+wearable sensor data understanding with natural language,
+raw physiological readings"
+,,,Physiological,SkinTemperature,,SkinTemperature,,166.7ms(6Hz),30 - 40°C,
+,,,Physiological,EDA,,"Skin Conductance (electrodermal activity, EDA)",,5ms(200Hz),1 - 20 kΩ,
+,,,Physiological,PPG,,Photoplethysmography,,10ms(100Hz),0-2w6(18-bit),
+,,,Motion,ACC,,3-axis accelerometer,,40ms(25Hz),±2g (m/s²),
+,,,Context,Steps Count,,Number of step,,1min,0-220,
+,,,Position,ALT,,Standard deviation of altimeter readings,,100ms(10Hz),300-1200 hPa(Hectopascals),
+,"PHIA
+Extension of PH-LLM",wearable,Physiological,HeartRate,"1. Personal Health Insights, open text 
+Q: How does my Stress Score correlate with my daily Steps?
+A/Insight: The stress score field is not supported yet. There is no correlation between your Stress Score and your daily Steps. However, both stress and physical activity can impact your overall health and well-being. It is important to find healthy ways to manage stress, such as exercise, yoga, or meditation. Additionally, it is important to get regular physical activity, which can help to reduce stress levels and improve your mood.
+2. questionaire, like What is the max sleep duration in this month?","Heart rate variability, measured in milliseconds, for that day.","465, 333, 171 participants,
+650h, 
+6000 model responses with 19 human annotators,
+automatic evaluation of 16000 model responses,
+release over 4000 health insights questions(closed and open-ended questions across multiple domains for both automated and human evaluation)",1s (1Hz),50 - 60 bpm,"analyze and interpret behavioral health data,
+behavioral health,
+Objective Personal Health QA, 
+Open-Ended Personal Health Insights QA,
+Healthcare,
+LLMs interpret wearable sensor data"
+,,,Context,Steps,,The number of steps taken during the day,,1s (1Hz),50 - 3w steps/day,
+,,,Context,sleep_minutes,,The total number of minutes of sleep from the night before. filtered from  Google Digital Wellbeing (DWB) study dataset,,1min,03:52 - 07:57,
+,,,Motion,Acc,,The average speed (in m/s) during this activity,,1ms (1kHZ),±2g (m/s²),
+,,,Position,GPS,,The distance (in meters) covered by the user during the activity,,whenever changed enough,"Lat: [-90,90]°, Lng: [-180,180]°, altitude: [-100000, 100000]m",
+,PMData,wearable,Physiological,HeartRate,"Google Forms (Demographics, Food, Drinking, and Weight) 
+PMSys sports logging smartphone application (self-reported measures like fatigue, mood, stress, etc)
+","20991392 entries, mean 1311962","16 participants
+5 months
+smartwatch wristbands",5s,50 - 60 bpm,"Stress Prediction
+Readiness Prediction
+Fatigue Prediction
+Sleep Quality Prediction"
+,,,Context,Steps,,"1534705 entries, mean 95919",,1min,"[0,148] steps",
+,,,Context,Calorie,,"3377529 entries, mean 211096",,1min,1k - 4k kcal,
+,,,Context,Sleep,,"2064 entires, mean 129",,whenever happens 1 day,7-8.5h,
+,,,Position,Distance,,"1534705 entries, mean 95919",,1min,0-1km,
+,LifeSnaps,wearable,Physiological,EDA,"Fitbit Sense (Automatically Synced Data; sleep, heart rate, stress, etc) watch,
+SEMA3 Data (Ecological Momentary Assessments; context and mood, step goal, etc),
+validated surveys (Self Reported Data; demographics, health, etc)",Electrodermal activity (EDA) responses are small changes in the sweat level of the skin,"39 participants, 16070 responses, from week1",< 1min,1 - 20 kΩ,"Stress Resilence Prediction
+Sleep Disorder Prediction"
+,,,Physiological,ECG,,An electrocardiogram (ECG) is a test that measures the electrical activity of the heartbeat,"15 participants, 73 responses",Arbitrary,±5 mV ,
+,,,Physiological,SpO2,,Blood oxygen saturation (SpO2) is the percentage of your blood that’s saturated with or contains oxygen,"27 participants, 1274 responses, from week1",1 day,95% - 100%,
+,,,Physiological,Respiratory Rate,,"Breathing rate, also known as respiratory rate, is the number of breaths you take per minute.","44 participants, 3000 responses, from week1",1 min,"[12, 40]",
+,,,Physiological,Temperature,,"Skin temperature is the temperature on the skin’s surface, measured during nighttime at regular intervals","61 participants, 4372238 responses, from week1",3 min,30 - 40°C,
+,,,Physiological,HeartRate,,Heart rate is the speed of the heartbeat measured by the number of contractions of the heart per minute.,"69 participants, 48720040 responses, from week1",< 1min,50 - 60 bpm,
+,,,Context,Steps,,Number of steps walked by an individual,"68 participants, 3010529 responses, from week1",3 min,"[0,148] steps",
+,,,Context,Calories,,Number of calories burned by an individual,"71 participants, 9675782 responses, from week1",3 min,1k - 4k kcal,
+,,,Position,Altitude,,Number of floors climbed by the user,"71 participants, 81022 responses, from week1",Arbitrary,"altitude [−139.01, 526.65]",
+,,,Position,Distance,,Distance walked by an individual,"68 participants, 3010529 responses, from week1",3 min,0-3km,
+,GLOBEM,wearable,Context,Sleep,"pre/post surveys(before the start and at the end of the study)
+weekly EMA survey (Ecological Momentary Assessment)","highlevel summary features (total duration of being asleep or in bed), and low-level features about the statistics (count, mean, max, min) of episodes of being asleep, restless, and awake during the sleep","497 participants
+multi-year 
+four years (10 weeks each year, from 2018 to 2021)
+INS-W_1 (2018) - 155 participants
+INS-W_2 (2019) - 218 participants
+INS-W_3 (2020) - 137 participants
+INS-W_4 (2021) - 195 participants",1day,7-8.5h,"Estimate of PHQ4 Depression
+Estimate of PHQ4 Anxiety"
+,,,Context,Steps,,"get physical activity. high-level features (number of steps, duration of being active), and low-level features about the statistics of active or sedentary episodes (mean, std, max, min).",,1day,4k-12k,
+,,,Context,Call,,"the statistics of incoming/outgoing calls’ duration (count, sum, mean, std, max, min, entropy), and the count of missed calls",,2 weeks,0-15,
+,,,Context,Bluetooth,,"the number of scans of participants’ own devices and others’ devices, as well as the unique count of these devices",,2weeks,0-8,
+,,,Context,Phone Usage,,"count, sum, mean, std, max, min",,1day,0-10h,
+,,,Position,Location,,"location variance, location entropy, travel distance, etc.",,1day,0-60km,
+,AW_FB,wearable,Physiological,HeartRate,"Activity label [lying, sitting, walking self-paced, and running 3 METs, 5 METs, and 7 METs]
+activity logs in a lab based protocol",Average heart rate/minute,"49 participants
+104 hours",1min,"Device: Mean (SD)
+AW: 91.1 (26.8)
+FB: 75.3(38.7)","Activity Recognition
+Calorie Burn Estimate"
+,,,Physiological,calories,,Amount of calories expended,,1min,"Device: Mean (SD)
+AW: 5.8 (7.3)
+FB: 40.8 (33)",
+,,,Context,Steps,,Number of steps/minute,,1min,"Device: Mean (SD)
+AW: 181.4 (270.4)
+FB: 7.7 (21.8)",
+,,,Position,distance,,Distance ran in metres,, ,"Device: Mean (SD)
+AW: 0.1 (0.1)
+FB: 23.8 (58)",
+,TILES-18,wearable,Physiological,heart rate,"1. surveys [daily Ecological Momentary Assessments (EMAs) for health,  job performance, personality, psychological flexibility, and psychological capital]
+2. post-study survey, many questions like Life Satisfaction, Perceived Stress, Psychological Flexibility, Work Related Acceptance, etc.
+3. recordings, like personal smartphone usage","Fitbit Wristband, OMSignal Garment","212 participants(clinical providers in a hospital workplace),
+over 10 weeks","1min, 1day",50 - 60 bpm,Mental Health
+,,,Physiological,PPG,,Fitbit Wristband,,"10ms(100Hz), 1day","0 - 262,143(18-bit)",
+,,,Physiological,ECG,,OMsignal garments,,4ms(250Hz),±5 mV ,
+,,,Physiological,Temperature,,Minew S1,,"1min, 24hours/day","[13.8,36.4] °C",
+,,,Motion,accelerometer,,"Minew E8, OMsignal garments",,"10ms, At work (12hour shifts)",±2g (m/s²),
+,,,Motion,gyroscope,,"Minew E8, OMsignal garments",,"10ms, At work (12hour shifts)",±200 °/s,
+,,,Context,breathing,,OMSignal Garment,,"10ms, At work (12hour shifts)",±32768 (PCM 16 bit),
+,,,Context,audio,,Unihertz Jelly Pro,,"10ms, At work (12hour shifts)",±32768 (PCM 16 bit),
+,,,Context,step count,,Fitbit Wristband,,1day,0-3w,
+,,,Context,sleep,,Fitbit Wristband,,1day,0-10h,
+,,,Context,Phone Usage,,RealizD,,1day,0-10h,
+,,,Context,humidity,,Minew S1,,"1min, 24hours/day",0 % -100 %,
+,"TILES-19
+",wearable,Physiological,heart rate,"1. Surveys, like Perceived Stress, from never (0) to very often (4)
+like Anxiety,  from almost never (1) to almost always (4)
+2. activity label, like Lunch/Conference/Patient Care
+3. recordings, like Cell phone usage time",Fitbit Charge 3,"57 participants(medical residents working in the intensive care unit), 
+over 3 weeks ","1min, 1day",50 - 60 bpm,Mental Health
+,,,Physiological,PPG,,Fitbit Charge 3,,"10ms(100Hz), 1day","0 - 262,143(18-bit)",
+,,,Context,audio,,Unihertz Atom,,"10ms, At work (12hour shifts)",±32768 (PCM 16 bit),
+,,,Context,step count,,Fitbit Charge 3,,1day,0-3w,
+,,,Context,sleep,,Fitbit Charge 3,,1day,0-10h,
+,,,Context,Phone Usage,,RescueTime,,1day,0-10h,
+,"Opportunity++
+
+based on Opportunity",wearable,Motion,acc,"Activity of Daily Living (ADL)
+like stand, walk, sit, lie, drink
+like ""open, close"" the fridge, dishwasher, each of the two doors, and each of the 3 drawers
+like toggle the light switch
+like clean the table",7 inertial measurement unitsand 12 3D acceleration sensors,"4 participants
+36 sensors
+25 body points(BODY_25 skeleton model)
+a kitchen environment
+17 types of mid-level activities
+6 different runs(5 ADL runs and 1 Drill run)
+19.75 h in total",25ms (40Hz),±2g (m/s²),HAR
+,,,Motion,gyro,,3D rate of turn,,25ms (40Hz),±200 °/s,
+,,,Motion,quaternion (acc+gyro+mag),,orientation of the sensor with respect to a world coordinate system in quaternions,,25ms (40Hz),"quaternion result calculate from sensor fusion, i.e. acc+gyro(+mag)",
+,,,Motion,magnet,,3D magnetic field,,25ms (40Hz),±200 μT ,
+,,,Context,video,,video recordings for annotation accurately,,10fps,res: 640 × 480 pixel,
+,,,Context,text/subtitles ,,"SRT files, from video for accurately annotation",,1s,text,
+,WECMD,wearable,Motion,Acc,"1. platforms[Pedestrian, UGV, SUV, etc.] 
+2. scenes [Large-scale walking on stairs, U-shaped walking, etc.]
+3. illumination conditions[Normal-HDR-Dark, Normal-HDR-Low Light, etc.]
+4. scinario [Indoors, Outdoors]","Honeywell HG4930, 6-axis",23 subsets categorized by motion dynamics and lighting,100Hz,±2g (m/s²),"Embodied Intelligence
+pedestrian navigation
+event-based perception
+(especially highly dynamic or low-light conditions)"
+,,,Motion,Gyro,,"Honeywell HG4930, 6-axis",,100Hz,±200 °/s,
+,,,Motion+Position,Mocap System,,"Nokov Mars
+localization accuracy 0.1 mm",,100Hz,"trajactory
+joints' [location, rotation]",
+,,,Context,Event camera,,DVXplorer,,100Hz,res: 640 × 480 px,
+,,,Context,RGB camera,,Flir Blackfly S,,10Hz,res: 1920 × 1200 px,
+,,,Context,LiDAR,,"Livox Mid-70, Velodyne VLP16",,Rotation rate: 10 Hz,"FOV 70.4◦ 
+16 channels FOV 360◦ ",
+,,,Position,GNSS,,"Novatel OEM718D 
+BDS/GPS/GLONASS/Galileo",,100Hz,"Lat: [-90,90]°
+Lng: [-180,180]° 
+altitude: [-100000, 100000]m",
+,TEPT,wearable,Physiological,ECG,"1. transport contextual
+1.1 Commute Mode[walk, bike, bus, etc.]
+1.2 more detailed classes like ""bus_vs_train"", 1 means bus and 2 means train
+like ""event_car"", did any event occur during the car drive? 1: yes; 2: no
+2. emotion records
+value: free text input
+classification: [positive, negative, neutral]
+positive like calm, happy, joy, etc.
+negative like upset, annoyed, etc.
+neutral like okay, neutral, etc.
+3. stress
+from 1 (indicating low stress and low satisfaction) to 10 
+(reflecting high stress and high satisfaction)
+4. activity
+Unknown: 0; Lying: 1; Sitting/standing: 2; Cycling: 3; Jogging: 5; Walking: 7","ECG belt recognized active travel modes like walking or standing, that include data where participants were sitting for longer than one minute (see column ‘ecgbelt_hr_mad_filtered’)",",
+44 participants, 
+the whole year 2023",3.5 min,±5 mV ,"human emotions recognition,
+HAR"
+,,,Physiological,Heart Rate,,"measured by root mean squared differences, column ‘ecgbelt_hrv_mad’.",,1s (1Hz),"[30.04,240]bpm",
+,,,Physiological,temperature,,chest-worn,,3.5 min,"[13.8,36.4] °C",
+,,,Motion,Acc,,"ecgbelt_moveacc, uses raw 3D acceleration signals from acc sensor (0.25-11Hz, order 4)",,90.9ms (11Hz),"[0,1.60]g",
+,,,Context,Speed,,calculates the mean of the vertical speed for each output interval. A positive value represents upward movement,,1s,"[−0.90, 0.64] m/s",
+,,,Context,StepCount,,steps taken in a given output interval,,"custom duration, like 3.5 min","[0,148] steps",
+,,,Position,GPS,,mean accuracy of 8 ± 12m,,3.5 min,"altitude [−139.01, 526.65], Longitude: 10.49217 to 10.57083; Latitude: 52.15681 to 52.31621",
