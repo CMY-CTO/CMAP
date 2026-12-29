@@ -1,0 +1,8 @@
+reason_code,reason,count
+E1,sensing has no personalized use,
+E2,personalizes only from interaction logs / ratings / clickstreams,
+E3,design or clinical validation of a regulated medical device,
+E4,short / poster / demo / non-archival workshop paper,
+E5,not peer-reviewed (and not an admissible 2024+ preprint),
+E6,duplicate or superseded version,
+E7,full text unavailable or not in English,
